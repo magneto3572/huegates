@@ -3,29 +3,163 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HueGates</title>
+<title>HueGates: Color Block Puzzle – Free sliding block puzzle game for Android | Board Lantern</title>
+<meta name="description" content="HueGates: Color Block Puzzle by Board Lantern. Slide every color block out through its own color door. 10 worlds of hand-made puzzles, a new daily puzzle, Time Rush and offline play. Free on Google Play.">
+<link rel="canonical" href="https://magneto3572.github.io/huegates/">
 <link rel="icon" href="icon.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<meta name="theme-color" content="#161A3C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HueGates by Board Lantern">
+<meta property="og:title" content="HueGates: Color Block Puzzle">
+<meta property="og:description" content="Slide every block out through its own color door. 10 worlds, daily puzzles, Time Rush, plays offline. Free on Google Play.">
+<meta property="og:url" content="https://magneto3572.github.io/huegates/">
+<meta property="og:image" content="https://magneto3572.github.io/huegates/assets/feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="home.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["VideoGame", "MobileApplication"],
+  "name": "HueGates: Color Block Puzzle",
+  "alternateName": "HueGates",
+  "description": "A relaxing color block puzzle game: slide each block out through the door of its own color. 10 worlds of hand-made puzzles, a daily puzzle, Time Rush and offline play.",
+  "url": "https://magneto3572.github.io/huegates/",
+  "image": "https://magneto3572.github.io/huegates/assets/feature.jpg",
+  "applicationCategory": "GameApplication",
+  "genre": "Puzzle",
+  "operatingSystem": "Android",
+  "gamePlatform": "Android",
+  "inLanguage": ["en", "hi", "es", "pt"],
+  "installUrl": "https://play.google.com/store/apps/details?id=com.boardlantern.huegates",
+  "sameAs": ["https://play.google.com/store/apps/details?id=com.boardlantern.huegates"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "Board Lantern" },
+  "publisher": { "@type": "Organization", "name": "Board Lantern" }
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#play">Skip to the puzzle</a>
+
+<header class="top">
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="36" height="36"><span>HueGates</span></a>
+  <nav>
+    <a href="#play">Try it</a>
+    <a href="#features">Features</a>
+    <a href="#screens">Screenshots</a>
+    <a class="pill" href="https://play.google.com/store/apps/details?id=com.boardlantern.huegates&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dnav">Get the game</a>
+  </nav>
+</header>
+
 <main>
-  <div class="hero">
-    <img src="icon.svg" alt="HueGates icon">
-    <h1>HueGates</h1>
-    <p class="date">Color block puzzle · by Board Lantern</p>
-  </div>
-  <section>
-    <h2>Slide every block out through its own colored gate</h2>
-    <p>Hundreds of hand-checked levels, a fresh daily puzzle, Time Rush and weekly events. Free on Android and iOS.</p>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Color block puzzle · by Board Lantern</p>
+      <h1>Slide. Match. <span class="hl">Escape!</span></h1>
+      <p class="lead">Slide every block out through the door of its own color. Easy to learn, tricky to master: <strong>HueGates: Color Block Puzzle</strong> is a calm, clever puzzle game for short breaks and long puzzle sessions.</p>
+      <div class="cta-row">
+        <a class="play-btn" id="playBtnHero" href="https://play.google.com/store/apps/details?id=com.boardlantern.huegates&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><small>Free download on</small><b>Google Play</b></span>
+        </a>
+        <a class="ghost-btn" href="#play">Play a puzzle here ↓</a>
+      </div>
+      <ul class="chips">
+        <li>10 worlds</li><li>Daily puzzle</li><li>Plays offline</li><li>Color-blind friendly</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="phone"><img src="assets/shot_1.jpg" alt="" width="540" height="960"></div>
+      <span class="floaty f1"></span><span class="floaty f2"></span><span class="floaty f3"></span><span class="floaty f4"></span>
+    </div>
   </section>
-  <section>
-    <h2>Legal and support</h2>
-    <ul>
-      <li><a href="privacy.html">Privacy Policy</a></li>
-      <li><a href="terms.html">Terms of Service</a></li>
-      <li>Support: <a href="mailto:bishal.singh.3572@gmail.com">bishal.singh.3572@gmail.com</a></li>
-    </ul>
+
+  <section class="demo" id="play" aria-labelledby="demoTitle">
+    <div class="demo-head">
+      <h2 id="demoTitle">Try it right here</h2>
+      <p>Drag a block. It moves one square at a time and stops where you let go. Drag it into the door of its own color to clear it.</p>
+    </div>
+    <div class="demo-body">
+      <div class="board-wrap">
+        <div class="hud">
+          <span id="lvlName">Level 1</span>
+          <span id="moves">Moves 0</span>
+        </div>
+        <div class="board" id="board" role="application" aria-label="Puzzle board. Tab to a block, then use the arrow keys to slide it."></div>
+        <div class="controls">
+          <button type="button" id="undoBtn">Undo</button>
+          <button type="button" id="resetBtn">Restart</button>
+          <div class="dots" id="dots" aria-label="Levels"></div>
+        </div>
+      </div>
+      <aside class="win" id="win" hidden>
+        <p class="stars" id="stars">★★★</p>
+        <h3 id="winTitle">Cleared!</h3>
+        <p id="winText"></p>
+        <button type="button" class="next" id="nextBtn">Next puzzle →</button>
+        <a class="play-btn small" href="https://play.google.com/store/apps/details?id=com.boardlantern.huegates&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddemo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><small>Hundreds more on</small><b>Google Play</b></span>
+        </a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="features" id="features" aria-labelledby="featTitle">
+    <h2 id="featTitle">Why players love HueGates</h2>
+    <div class="grid">
+      <article class="card reveal"><span class="ico c-blue">▦</span><h3>10 worlds of hand-made puzzles</h3><p>One-way blocks, locks, ice, moving doors, shared doors, bigger boards and timed levels. Every world adds a new twist.</p></article>
+      <article class="card reveal"><span class="ico c-yellow">☀</span><h3>A new puzzle every day</h3><p>A fresh daily puzzle with a streak to keep alive, weekly events with a reward chest and seasonal events.</p></article>
+      <article class="card reveal"><span class="ico c-red">⏱</span><h3>Time Rush</h3><p>Clear as many boards as you can before the clock runs out, then chase your best score on the leaderboard.</p></article>
+      <article class="card reveal"><span class="ico c-green">★</span><h3>Relax or challenge your brain</h3><p>Finish in the fewest moves for 3 stars. Hints, undo and redo are there whenever you get stuck.</p></article>
+      <article class="card reveal"><span class="ico c-purple">✈</span><h3>Plays offline</h3><p>No Wi-Fi needed. Sign in with Google Play Games to keep your progress safe in the cloud.</p></article>
+      <article class="card reveal"><span class="ico c-teal">◐</span><h3>Made for everyone</h3><p>Light and dark themes, a symbol on every block for color-blind players, and English, Hindi, Spanish and Portuguese.</p></article>
+    </div>
+  </section>
+
+  <section class="screens" id="screens" aria-labelledby="shotTitle">
+    <div class="screens-head">
+      <h2 id="shotTitle">A look inside</h2>
+      <div class="arrows"><button type="button" id="prevShot" aria-label="Previous screenshot">←</button><button type="button" id="nextShot" aria-label="Next screenshot">→</button></div>
+    </div>
+    <div class="strip" id="strip" tabindex="0" aria-label="Screenshots">
+      <img src="assets/shot_1.jpg" alt="HueGates level with color blocks and matching doors" loading="lazy" width="540" height="960">
+      <img src="assets/shot_2.jpg" alt="HueGates screenshot 2" loading="lazy" width="540" height="960">
+      <img src="assets/shot_3.jpg" alt="HueGates screenshot 3" loading="lazy" width="540" height="960">
+      <img src="assets/shot_4.jpg" alt="HueGates screenshot 4" loading="lazy" width="540" height="960">
+      <img src="assets/shot_5.jpg" alt="HueGates screenshot 5" loading="lazy" width="540" height="960">
+      <img src="assets/shot_6.jpg" alt="HueGates screenshot 6" loading="lazy" width="540" height="960">
+      <img src="assets/shot_7.jpg" alt="HueGates screenshot 7" loading="lazy" width="540" height="960">
+      <img src="assets/shot_8.jpg" alt="HueGates screenshot 8" loading="lazy" width="540" height="960">
+    </div>
+  </section>
+
+  <section class="trailer" aria-labelledby="trailerTitle">
+    <h2 id="trailerTitle">Watch the trailer</h2>
+    <video controls preload="none" poster="assets/feature.jpg" playsinline muted>
+      <source src="assets/trailer.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <section class="final">
+    <img src="icon.svg" alt="HueGates icon" width="96" height="96">
+    <h2>How many worlds can you clear?</h2>
+    <p>HueGates: Color Block Puzzle is free to play, with optional ads and a one-time “Remove ads” purchase.</p>
+    <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.boardlantern.huegates&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><small>Free download on</small><b>Google Play</b></span>
+    </a>
+    <p class="soon">iPhone and iPad version coming later.</p>
   </section>
 </main>
+
+<footer class="foot">
+  <p><strong>HueGates: Color Block Puzzle</strong> · made by Board Lantern, an independent developer in India.</p>
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="mailto:bishal.singh.3572@gmail.com">Support</a></p>
+  <p class="fine">Google Play is a trademark of Google LLC.</p>
+</footer>
+
+<script src="app.js" defer></script>
 </body>
 </html>
