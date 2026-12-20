@@ -40,12 +40,12 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#play">Skip to the puzzle</a>
+<a class="skip" href="#play">Skip to the gameplay video</a>
 
 <header class="top">
   <a class="brand" href="./"><img src="icon.svg" alt="" width="36" height="36"><span>HueGates</span></a>
   <nav>
-    <a href="#play">Try it</a>
+    <a href="#play">Gameplay</a>
     <a href="#features">Features</a>
     <a href="#screens">Screenshots</a>
     <a class="pill" href="https://play.google.com/store/apps/details?id=com.boardlantern.huegates&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dnav">Get the game</a>
@@ -63,7 +63,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span><small>Free download on</small><b>Google Play</b></span>
         </a>
-        <a class="ghost-btn" href="#play">Play a puzzle here ↓</a>
+        <a class="ghost-btn" href="#play">Watch gameplay ↓</a>
       </div>
       <ul class="chips">
         <li>10 worlds</li><li>Daily puzzle</li><li>Plays offline</li><li>Color-blind friendly</li>
@@ -76,33 +76,26 @@
   </section>
 
   <section class="demo" id="play" aria-labelledby="demoTitle">
-    <div class="demo-head">
-      <h2 id="demoTitle">Try it right here</h2>
-      <p>Drag a block. It moves one square at a time and stops where you let go. Drag it into the door of its own color to clear it.</p>
-    </div>
     <div class="demo-body">
-      <div class="board-wrap">
-        <div class="hud">
-          <span id="lvlName">Level 1</span>
-          <span id="moves">Moves 0</span>
-        </div>
-        <div class="board" id="board" role="application" aria-label="Puzzle board. Tab to a block, then use the arrow keys to slide it."></div>
-        <div class="controls">
-          <button type="button" id="undoBtn">Undo</button>
-          <button type="button" id="resetBtn">Restart</button>
-          <div class="dots" id="dots" aria-label="Levels"></div>
-        </div>
+      <div class="gameplay-phone">
+        <video id="gameplayVideo" autoplay muted loop playsinline preload="metadata" poster="assets/gameplay.jpg" aria-label="HueGates gameplay: blocks slide out through doors of their own color">
+          <source src="assets/gameplay.mp4" type="video/mp4">
+        </video>
+        <button type="button" class="sound-btn" id="soundBtn" aria-pressed="false">Sound on</button>
       </div>
-      <aside class="win" id="win" hidden>
-        <p class="stars" id="stars">★★★</p>
-        <h3 id="winTitle">Cleared!</h3>
-        <p id="winText"></p>
-        <button type="button" class="next" id="nextBtn">Next puzzle →</button>
-        <a class="play-btn small" href="https://play.google.com/store/apps/details?id=com.boardlantern.huegates&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddemo">
+      <div class="demo-copy">
+        <h2 id="demoTitle">See how it plays</h2>
+        <p>Drag a block. It slides one square at a time and stops where you let go. Guide it into the door of its own color to clear it, then clear the whole board.</p>
+        <ul class="howto">
+          <li><b>Locks</b> open when you clear the right block.</li>
+          <li><b>Ice blocks</b> never stop halfway.</li>
+          <li><b>Stuck?</b> Smash a block with the hammer.</li>
+        </ul>
+        <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.boardlantern.huegates&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddemo">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span><small>Hundreds more on</small><b>Google Play</b></span>
+          <span><small>Play hundreds of levels on</small><b>Google Play</b></span>
         </a>
-      </aside>
+      </div>
     </div>
   </section>
 
