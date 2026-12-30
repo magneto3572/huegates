@@ -63,13 +63,14 @@
     <h2>Notifications</h2>
     <p>If you allow notifications, the game schedules reminders on your device (for example when your lives are full or a new daily puzzle is ready). They are created on your device and nothing is sent to us.</p>
     <p>On Android we may also send occasional news (for example a new festival or new levels) through Google Firebase Cloud Messaging. For this, Firebase gives the app a random messaging token and records which topics it listens to (all players, and the game language). The token is not linked to your name or account, and we only send messages to topics, never to a single device. You can turn all notifications off in your device settings.</p>
+    <p>The Android game also checks Google Firebase Remote Config for a few settings, such as how important an app update is. For this, Firebase receives a random installation ID and basic app and device information (app version, language, country and Android version). It is not used for ads.</p>
   </section>
 
   <section>
     <h2>Who receives data</h2>
     <p>We do not sell your data. The data described above goes only to these service providers, which process it for the purposes stated:</p>
     <ul>
-      <li>Google (Firebase Analytics, Firebase Crashlytics, Firebase Cloud Messaging, AdMob, Google Play Billing, Google Play Games, Android backup), see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>;</li>
+      <li>Google (Firebase Analytics, Firebase Crashlytics, Firebase Cloud Messaging, Firebase Remote Config, AdMob, Google Play Billing, Google Play Games, Android backup), see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>;</li>
       <li>Meta Platforms (Facebook SDK on Android, to measure our ads), see the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>;</li>
       <li>Apple (App Store purchases, iCloud backup of your progress, and notifications on iOS), see the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
     </ul>
